@@ -1,0 +1,6 @@
+沪宅图鉴源码
+
+website/  是网站源码（Next.js + TypeScript）。在该目录执行 npm install，再 npm run build，即可生成静态页面。
+desktop-app/  是把静态页面打包成可双击软件的 Go 源码。编译前需要把网站的 site/ 或 out/ 拷到 desktop-app/site/，然后 go build。
+
+这里不含 node_modules、编译结果和已经放到桌面的那个 exe。

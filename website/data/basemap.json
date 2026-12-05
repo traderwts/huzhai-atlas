@@ -1,0 +1,4 @@
+{
+  "crs": "EPSG:4326",
+  "source": "阿里云 DataV GeoAtlas 上海市市辖区边界 areas_v3/bound/310000_full.json。与 OSM 车站、太平洋房屋坐标同落在对应区内。"
+}

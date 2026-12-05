@@ -1,0 +1,812 @@
+[
+  {
+    "id": "嘉定区|丰庄",
+    "district": "嘉定区",
+    "name": "丰庄",
+    "lng": 121.371784,
+    "lat": 31.261053,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "嘉定区|南翔",
+    "district": "嘉定区",
+    "name": "南翔",
+    "lng": 121.320365,
+    "lat": 31.312072,
+    "count": 17,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "嘉定区|嘉定新城",
+    "district": "嘉定区",
+    "name": "嘉定新城",
+    "lng": 121.267966,
+    "lat": 31.344388,
+    "count": 16,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "嘉定区|安亭",
+    "district": "嘉定区",
+    "name": "安亭",
+    "lng": 121.19902,
+    "lat": 31.284485,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "嘉定区|新成路",
+    "district": "嘉定区",
+    "name": "新成路",
+    "lng": 121.254849,
+    "lat": 31.336746,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "嘉定区|江桥",
+    "district": "嘉定区",
+    "name": "江桥",
+    "lng": 121.332101,
+    "lat": 31.274876,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "嘉定区|菊园新区",
+    "district": "嘉定区",
+    "name": "菊园新区",
+    "lng": 121.243964,
+    "lat": 31.398631,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "宝山区|上大",
+    "district": "宝山区",
+    "name": "上大",
+    "lng": 121.394163,
+    "lat": 31.328283,
+    "count": 10,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "宝山区|共康",
+    "district": "宝山区",
+    "name": "共康",
+    "lng": 121.436227,
+    "lat": 31.340991,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "宝山区|大华",
+    "district": "宝山区",
+    "name": "大华",
+    "lng": 121.405768,
+    "lat": 31.297125,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "宝山区|大场镇",
+    "district": "宝山区",
+    "name": "大场镇",
+    "lng": 121.394938,
+    "lat": 31.311582,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "宝山区|杨行",
+    "district": "宝山区",
+    "name": "杨行",
+    "lng": 121.452331,
+    "lat": 31.372603,
+    "count": 5,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "宝山区|罗店",
+    "district": "宝山区",
+    "name": "罗店",
+    "lng": 121.373656,
+    "lat": 31.403405,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "宝山区|顾村",
+    "district": "宝山区",
+    "name": "顾村",
+    "lng": 121.393775,
+    "lat": 31.357958,
+    "count": 6,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "徐汇区|华东理工",
+    "district": "徐汇区",
+    "name": "华东理工",
+    "lng": 121.435912,
+    "lat": 31.139537,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "徐汇区|华泾",
+    "district": "徐汇区",
+    "name": "华泾",
+    "lng": 121.46552,
+    "lat": 31.123226,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "徐汇区|康健",
+    "district": "徐汇区",
+    "name": "康健",
+    "lng": 121.41855,
+    "lat": 31.168677,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "徐汇区|徐汇滨江",
+    "district": "徐汇区",
+    "name": "徐汇滨江",
+    "lng": 121.466575,
+    "lat": 31.184488,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "徐汇区|斜土路",
+    "district": "徐汇区",
+    "name": "斜土路",
+    "lng": 121.468344,
+    "lat": 31.204078,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "徐汇区|植物园",
+    "district": "徐汇区",
+    "name": "植物园",
+    "lng": 121.458154,
+    "lat": 31.144692,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "徐汇区|漕河泾",
+    "district": "徐汇区",
+    "name": "漕河泾",
+    "lng": 121.419158,
+    "lat": 31.17739,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "徐汇区|田林",
+    "district": "徐汇区",
+    "name": "田林",
+    "lng": 121.426595,
+    "lat": 31.189696,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "徐汇区|长桥",
+    "district": "徐汇区",
+    "name": "长桥",
+    "lng": 121.455399,
+    "lat": 31.143428,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "徐汇区|龙华",
+    "district": "徐汇区",
+    "name": "龙华",
+    "lng": 121.446047,
+    "lat": 31.17721,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "普陀区|万里",
+    "district": "普陀区",
+    "name": "万里",
+    "lng": 121.407815,
+    "lat": 31.271505,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "普陀区|光新",
+    "district": "普陀区",
+    "name": "光新",
+    "lng": 121.438298,
+    "lat": 31.261169,
+    "count": 4,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "普陀区|曹杨",
+    "district": "普陀区",
+    "name": "曹杨",
+    "lng": 121.409915,
+    "lat": 31.249162,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "普陀区|桃浦",
+    "district": "普陀区",
+    "name": "桃浦",
+    "lng": 121.394078,
+    "lat": 31.283983,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "普陀区|武宁",
+    "district": "普陀区",
+    "name": "武宁",
+    "lng": 121.428477,
+    "lat": 31.240275,
+    "count": 8,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "普陀区|真光",
+    "district": "普陀区",
+    "name": "真光",
+    "lng": 121.37663,
+    "lat": 31.265738,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "普陀区|真如",
+    "district": "普陀区",
+    "name": "真如",
+    "lng": 121.416932,
+    "lat": 31.261341,
+    "count": 5,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "普陀区|长寿路",
+    "district": "普陀区",
+    "name": "长寿路",
+    "lng": 121.446354,
+    "lat": 31.248261,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "普陀区|长征",
+    "district": "普陀区",
+    "name": "长征",
+    "lng": 121.37822,
+    "lat": 31.24239,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "杨浦区|周家嘴路",
+    "district": "杨浦区",
+    "name": "周家嘴路",
+    "lng": 121.524692,
+    "lat": 31.272562,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "杨浦区|新江湾城",
+    "district": "杨浦区",
+    "name": "新江湾城",
+    "lng": 121.517174,
+    "lat": 31.327413,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "松江区|九亭",
+    "district": "松江区",
+    "name": "九亭",
+    "lng": 121.314365,
+    "lat": 31.14987,
+    "count": 7,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "松江区|佘山",
+    "district": "松江区",
+    "name": "佘山",
+    "lng": 121.204129,
+    "lat": 31.119232,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "松江区|新桥",
+    "district": "松江区",
+    "name": "新桥",
+    "lng": 121.320798,
+    "lat": 31.077846,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "松江区|松江大学城",
+    "district": "松江区",
+    "name": "松江大学城",
+    "lng": 121.221471,
+    "lat": 31.065661,
+    "count": 13,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "松江区|松江新城",
+    "district": "松江区",
+    "name": "松江新城",
+    "lng": 121.201397,
+    "lat": 31.040154,
+    "count": 6,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "松江区|松江老城",
+    "district": "松江区",
+    "name": "松江老城",
+    "lng": 121.198798,
+    "lat": 31.024373,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "松江区|泗泾",
+    "district": "松江区",
+    "name": "泗泾",
+    "lng": 121.263893,
+    "lat": 31.114256,
+    "count": 14,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "松江区|洞泾",
+    "district": "松江区",
+    "name": "洞泾",
+    "lng": 121.290088,
+    "lat": 31.087235,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "松江区|莘闵别墅",
+    "district": "松江区",
+    "name": "莘闵别墅",
+    "lng": 121.347612,
+    "lat": 31.085623,
+    "count": 7,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|三林",
+    "district": "浦东新区",
+    "name": "三林",
+    "lng": 121.531225,
+    "lat": 31.150337,
+    "count": 5,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|北蔡",
+    "district": "浦东新区",
+    "name": "北蔡",
+    "lng": 121.53781,
+    "lat": 31.183015,
+    "count": 9,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|周浦",
+    "district": "浦东新区",
+    "name": "周浦",
+    "lng": 121.629675,
+    "lat": 31.102005,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|唐镇",
+    "district": "浦东新区",
+    "name": "唐镇",
+    "lng": 121.67141,
+    "lat": 31.229617,
+    "count": 7,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|康桥",
+    "district": "浦东新区",
+    "name": "康桥",
+    "lng": 121.608893,
+    "lat": 31.147368,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|张江",
+    "district": "浦东新区",
+    "name": "张江",
+    "lng": 121.616434,
+    "lat": 31.196298,
+    "count": 13,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|御桥",
+    "district": "浦东新区",
+    "name": "御桥",
+    "lng": 121.583444,
+    "lat": 31.159605,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|杨东",
+    "district": "浦东新区",
+    "name": "杨东",
+    "lng": 121.543379,
+    "lat": 31.215749,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|杨思前滩",
+    "district": "浦东新区",
+    "name": "杨思前滩",
+    "lng": 121.488882,
+    "lat": 31.159157,
+    "count": 15,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|梅园",
+    "district": "浦东新区",
+    "name": "梅园",
+    "lng": 121.546119,
+    "lat": 31.246016,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|航头",
+    "district": "浦东新区",
+    "name": "航头",
+    "lng": 121.592705,
+    "lat": 31.049222,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|花木",
+    "district": "浦东新区",
+    "name": "花木",
+    "lng": 121.552437,
+    "lat": 31.209853,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|金桥",
+    "district": "浦东新区",
+    "name": "金桥",
+    "lng": 121.596985,
+    "lat": 31.262795,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|高行",
+    "district": "浦东新区",
+    "name": "高行",
+    "lng": 121.603379,
+    "lat": 31.309679,
+    "count": 9,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "浦东新区|高行 / 森兰",
+    "district": "浦东新区",
+    "name": "高行 / 森兰",
+    "lng": 121.600056,
+    "lat": 31.294813,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "虹口区|临平路",
+    "district": "虹口区",
+    "name": "临平路",
+    "lng": 121.503667,
+    "lat": 31.272934,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "长宁区|中山公园",
+    "district": "长宁区",
+    "name": "中山公园",
+    "lng": 121.425689,
+    "lat": 31.220432,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "长宁区|新华路",
+    "district": "长宁区",
+    "name": "新华路",
+    "lng": 121.42459,
+    "lat": 31.204798,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|七宝",
+    "district": "闵行区",
+    "name": "七宝",
+    "lng": 121.361614,
+    "lat": 31.150731,
+    "count": 5,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|古美",
+    "district": "闵行区",
+    "name": "古美",
+    "lng": 121.398199,
+    "lat": 31.150123,
+    "count": 4,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|春申",
+    "district": "闵行区",
+    "name": "春申",
+    "lng": 121.423279,
+    "lat": 31.114395,
+    "count": 4,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|梅陇",
+    "district": "闵行区",
+    "name": "梅陇",
+    "lng": 121.409703,
+    "lat": 31.130597,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|浦江",
+    "district": "闵行区",
+    "name": "浦江",
+    "lng": 121.502401,
+    "lat": 31.100324,
+    "count": 12,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|老闵行",
+    "district": "闵行区",
+    "name": "老闵行",
+    "lng": 121.405631,
+    "lat": 31.024841,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|莘庄北广场",
+    "district": "闵行区",
+    "name": "莘庄北广场",
+    "lng": 121.366191,
+    "lat": 31.132718,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|莘庄南广场",
+    "district": "闵行区",
+    "name": "莘庄南广场",
+    "lng": 121.392002,
+    "lat": 31.111962,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|金汇",
+    "district": "闵行区",
+    "name": "金汇",
+    "lng": 121.389759,
+    "lat": 31.182098,
+    "count": 4,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|金虹桥",
+    "district": "闵行区",
+    "name": "金虹桥",
+    "lng": 121.399809,
+    "lat": 31.191127,
+    "count": 6,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|颛桥",
+    "district": "闵行区",
+    "name": "颛桥",
+    "lng": 121.41749,
+    "lat": 31.060926,
+    "count": 6,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|马桥",
+    "district": "闵行区",
+    "name": "马桥",
+    "lng": 121.374492,
+    "lat": 31.043819,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "闵行区|龙柏",
+    "district": "闵行区",
+    "name": "龙柏",
+    "lng": 121.370831,
+    "lat": 31.177546,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "青浦区|夏阳",
+    "district": "青浦区",
+    "name": "夏阳",
+    "lng": 121.142506,
+    "lat": 31.158959,
+    "count": 4,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "青浦区|徐泾",
+    "district": "青浦区",
+    "name": "徐泾",
+    "lng": 121.286105,
+    "lat": 31.178696,
+    "count": 21,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "青浦区|朱家角",
+    "district": "青浦区",
+    "name": "朱家角",
+    "lng": 121.031167,
+    "lat": 31.119262,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "青浦区|盈浦",
+    "district": "青浦区",
+    "name": "盈浦",
+    "lng": 121.105956,
+    "lat": 31.155934,
+    "count": 5,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "青浦区|赵巷",
+    "district": "青浦区",
+    "name": "赵巷",
+    "lng": 121.230762,
+    "lat": 31.139968,
+    "count": 10,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "静安区|不夜城",
+    "district": "静安区",
+    "name": "不夜城",
+    "lng": 121.464063,
+    "lat": 31.254654,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "静安区|东区阳城，西区大宁",
+    "district": "静安区",
+    "name": "东区阳城，西区大宁",
+    "lng": 121.45166,
+    "lat": 31.297853,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "静安区|大宁",
+    "district": "静安区",
+    "name": "大宁",
+    "lng": 121.457617,
+    "lat": 31.276068,
+    "count": 3,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "静安区|曹家渡",
+    "district": "静安区",
+    "name": "曹家渡",
+    "lng": 121.439859,
+    "lat": 31.239821,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "静安区|永和",
+    "district": "静安区",
+    "name": "永和",
+    "lng": 121.431934,
+    "lat": 31.303775,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "静安区|江宁路",
+    "district": "静安区",
+    "name": "江宁路",
+    "lng": 121.45647,
+    "lat": 31.247361,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "静安区|西藏北路",
+    "district": "静安区",
+    "name": "西藏北路",
+    "lng": 121.480405,
+    "lat": 31.26168,
+    "count": 2,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "黄浦区|董家渡",
+    "district": "黄浦区",
+    "name": "董家渡",
+    "lng": 121.500764,
+    "lat": 31.220274,
+    "count": 1,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "黄浦区|蓬莱公园",
+    "district": "黄浦区",
+    "name": "蓬莱公园",
+    "lng": 121.499374,
+    "lat": 31.214836,
+    "count": 5,
+    "anchor": "verified-communities"
+  },
+  {
+    "id": "黄浦区|黄浦滨江",
+    "district": "黄浦区",
+    "name": "黄浦滨江",
+    "lng": 121.509203,
+    "lat": 31.224212,
+    "count": 1,
+    "anchor": "verified-communities"
+  }
+]
